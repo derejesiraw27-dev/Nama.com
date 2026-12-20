@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="sodoBg" x1="48" y1="32" x2="464" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EF4444"/>
+      <stop offset="50%" stop-color="#DC2626"/>
+      <stop offset="100%" stop-color="#991B1B"/>
+    </linearGradient>
+    <radialGradient id="sodoGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(200 120) rotate(55) scale(360)">
+      <stop offset="0%" stop-color="#FCA5A5" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#FCA5A5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sodoFg" x1="256" y1="100" x2="256" y2="416" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FEF2F2"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="116" fill="url(#sodoBg)"/>
+  <rect width="512" height="512" rx="116" fill="url(#sodoGlow)"/>
+  <rect x="6" y="6" width="500" height="500" rx="110" stroke="#FECACA" stroke-opacity="0.28" stroke-width="4"/>
+
+  <!-- Mother head -->
+  <circle cx="188" cy="138" r="42" fill="url(#sodoFg)"/>
+
+  <!-- Mother torso & protective cradling embrace -->
+  <path
+    d="M192 200 C150 200, 122 242, 122 296 C122 368, 178 414, 266 414 C338 414, 392 374, 404 322 C408 304, 392 296, 380 310 C356 338, 316 356, 272 350 C228 344, 214 304, 224 260 C230 228, 218 200, 192 200 Z"
+    fill="url(#sodoFg)"
+  />
+
+  <!-- Child head -->
+  <circle cx="310" cy="194" r="32" fill="url(#sodoFg)"/>
+
+  <!-- Child nestled body -->
+  <path
+    d="M308 246 C340 246, 364 268, 360 298 C356 322, 326 334, 288 328 C256 322, 244 298, 254 274 C264 252, 284 246, 308 246 Z"
+    fill="url(#sodoFg)"
+  />
+</svg>
